@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Nunito', Arial, sans-serif; background: #fff8ee; color: #3b2417; text-align: center; }
+h1, h2, h3, .logo { font-family: 'Comfortaa', Arial, sans-serif; }
+
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 15px 30px; background: #5a3320; color: #fff; }
+.logo { font-size: 24px; }
+nav { display: flex; gap: 10px; }
+nav a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 8px; }
+nav a:hover, nav a.active { background: #a8653d; }
+
+main { max-width: 900px; margin: 0 auto; padding: 16px; animation: appear 1s; }
+.button { display: inline-block; padding: 12px 20px; background: #a8653d; color: #fff; border-radius: 8px; text-decoration: none; }
+
+.menu-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.menu-nav a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #fff;
+  color: #5a3320;
+  border: 1px solid #e5d3bd;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu-nav a:hover {
+  background: #a8653d;
+  color: #fff;
+  border-color: #a8653d;
+  transform: translateY(-2px);
+}
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.card { background: #fff; border: 1px solid #e5d3bd; border-radius: 12px; padding: 12px; transition: transform 0.3s; }
+.card:hover { transform: scale(1.04); }
+img { max-width: 100%; }
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.map-container {
+  position: relative;
+  max-width: 750px;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5d3bd;
+}
+
+.map-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.map-pin {
+  position: absolute;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.map-pin:hover {
+  background: rgba(168, 101, 61, 0.2);
+  outline: 2px dashed #a8653d;
+}
+
+.info:target { background: #ffe08a; padding: 10px; border-radius: 8px; }
+footer { padding: 20px; background: #5a3320; color: #fff; margin-top: 30px; }
+
+@keyframes appear { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 500px) {
+  header { flex-direction: column; }
+  h1 { font-size: 24px; }
+}
